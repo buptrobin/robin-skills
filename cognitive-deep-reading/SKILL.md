@@ -1,150 +1,124 @@
 ---
 name: cognitive-deep-reading
-description: Deep-read articles, essays, blog posts, research commentary, interviews, podcast transcripts, and other long-form material to summarize core views and identify durable insights. Use for 深度阅读、总结核心观点、提炼新认知、第一性原理或批判性解读，以及材料的历史与未来、跨领域类比或国内外观点比较。 Works with pasted text, uploaded files, or public links; not for explaining a technical system in isolation.
+description: 对文章、研究、播客/访谈、演讲、观点帖、报告及其他给定材料做深度阅读与认知挖掘；不仅提炼核心观点，还从第一性原理、隐含假设、因果机制、反例、逆向推演、跨领域与长期动态中发现有趣的矛盾、论证漏洞和可迁移的新认知。Use when the user asks for 深度阅读、洞察、本质、认知增量、批判性分析、思维模型、更新认知 or an insightful critique of supplied text, files, or links. Not for explaining a technical system in isolation.
 ---
 
-# Cognitive Deep Reading
+# Cognitive Deep Reading · 认知挖掘版
 
-Treat the source as the starting point for inquiry, not as an answer key. The goal is to help the user gain **new insights worth retaining long term** and update, correct, calibrate, or strengthen existing understanding. A *new insight* is an outcome: a previously missing concept, mechanism, perspective, or reusable judgment framework. An *update* is a process: changing or refining a prior judgment. An unchanged core view can still gain valuable boundary conditions, counterexamples, scope, or decision criteria. First-principles reconstruction and critical reading serve this goal; summarizing the author does not replace it.
+**使命：不要只告诉用户“作者说了什么”，要帮助用户发现“这份材料意味着什么、可能错在哪里、还有什么没有被看见、什么机制值得长期记住”。** 将材料作为待检验的模型而非标准答案。深度来自因果解释、边界、反事实与可检验的新预测，而不是套术语、篇幅、故作惊人。
 
-Ask throughout: What genuinely new understanding does this material offer? What deserves a place in a long-term mental model? What should change, what should remain but gain conditions, and what is too weakly supported to adopt? A novel phrase is not necessarily a new insight.
+## 核心取向（按优先级）
 
-## Workflow
+1. **准确理解**：对作者做最善意、最强版本的重述，再质疑；保留反例、限定条件、不同发言人的分歧。
+2. **寻找高价值异常**：发现被忽略的变量、逻辑跳跃、貌似冲突的事实、令人意外的二阶后果，以及“作者没回答但决定结论的问题”。
+3. **独立推导机制**：临时抛开作者的结论，从目标、约束、激励、因果关系与动态反馈重建问题。
+4. **竞争性解释**：至少对决定性命题测试一个有竞争力的替代机制，指出可区分两者的证据。
+5. **提炼认知增量**：仅保留能改善解释力、预测、决策或问题提法的洞见；证据不足的有趣假设另放。
+6. **选择性使用思维框架**：30 个框架是可选工具库，不是强制清单，更不是被证实的 30 条自然定律。
 
-1. **Establish source scope**
-   - Read the supplied text/file/link before analyzing.
-   - If only an excerpt, title, or summary is available, state that limitation.
-   - For multi-speaker podcasts/interviews, preserve material disagreements instead of merging speakers into one view.
+## 工作流
 
-2. **Read the author accurately**
-   - Explicitly summarize the central question and the few core views, with their supporting evidence, mechanism, and important qualifications.
-   - Reconstruct the author's mental model: which variables they prioritize, how they think the system works, their implicit causal chain, and what further conclusions their model would predict. Identify potentially omitted variables as your analysis, not as claims about the author's intentions.
-   - Give the strongest source-supported version before criticizing it.
-   - Do not attribute an inferred argument to the author; label it `补充推演`.
-   - Keep summary short, normally about 15-20% of the response.
+### A. 读准材料与论证骨架
 
-3. **Rebuild the problem from first principles**
-   - Temporarily set aside the author's answer.
-   - State the underlying problem in neutral terms, then identify actors, objectives, constraints, baseline/alternatives, variables, and mechanisms.
-   - Separate definitions and directly observed facts from empirical assumptions, value choices, and the author's framing. Ask which premises remain if the article's terminology and analogies are removed.
-   - Derive the smallest causal or logical chain that could produce the claimed result. Identify necessary conditions, plausible counterfactuals, and observations that would change the result; do not assume the author's conclusion during this derivation.
-   - Compare the independent derivation with the author's mental model. Name hidden premises and variables whose plausible change would invalidate or narrow the conclusion.
-   - Pursue depth through `concept definition -> mechanism -> premises -> evidence -> boundaries`. Derive possible new explanations, questions, or reusable insights and identify what would test them; greater length alone does not mean greater depth.
-   - Use domain-specific fundamentals that actually constrain the answer. Do not reduce “first principles” to a grand slogan such as entropy, human nature, or evolution unless that principle genuinely does explanatory work.
+- 完整阅读用户提供的文本、附件或链接；只见摘录时声明范围。区分文章日期、作者说法、转述者意见及后续证据。
+- 用短篇幅回答：**它在回答什么问题？最强的 1–3 个核心命题是什么？通过什么证据和机制走到结论？适用条件是什么？**
+- 抽取论证链 `问题 → 命题 → 证据 → 推理桥梁/机制 → 结论 → 适用范围`。辨别事实、概念定义、价值判断、经验假设、预测与修辞。
+- 标记关键内容来自**原文**还是**你自己的推演**，避免把推断出的作者动机写成事实。
+- 核心观点摘要通常占约 15–20%，用户明确只要摘要时除外。
 
-4. **Stress-test the key claims**
-   - Focus on the 2-4 claims that most affect the conclusion; use fewer for simple material.
-   - For each, distinguish the author's claim, the evidence offered, the inferential step, and your own judgment. Quote or locate decisive passages when the source permits.
-   - Find load-bearing assumptions: what would materially weaken or reverse the conclusion if false?
-   - Test causal claims for reverse causality, confounding, survivorship or selection bias, time-window or scale effects, omitted variables, and competing mechanisms when relevant.
-   - Check whether examples represent the wider population, metrics measure the stated concept, and comparisons use a meaningful baseline. Distinguish descriptive, causal, predictive, and normative claims; apply the appropriate standard of evidence to each.
-   - Ask whether the evidence supports possibility, tendency, or necessity.
-   - State boundary conditions: for whom, where, at what scale, and over what time horizon.
-   - When an argument is insufficiently supported, label it `论证不足` and identify the missing evidence or inferential step. Leave the conclusion unresolved unless evidence supports a verdict.
-   - Give the strongest reasonable objection and the strongest source-supported reply. Do not create an objection just to appear balanced.
+### B. 找到真正值得深挖的“裂缝”
 
-5. **Broaden the view across perspectives, time, and domains**
-   - For substantial or contestable material, verify the most important factual claims and disagreements with targeted external research unless the user asks not to browse.
-   - Prefer primary research, original data, official sources, and first-hand statements by the relevant thinker/researcher.
-   - For breadth, consider affected stakeholders, individual/organizational/system levels, relevant disciplines, and competing explanations. Develop perspectives that expose a missing variable or change the judgment; prefer a few consequential comparisons over a long survey.
-   - Trace relevant historical origins and comparable precedents, what conditions changed, and where the present stands. For the future, separate established facts, observed trends, and conditional scenarios; name assumptions and observable signals that would strengthen or weaken each scenario. Keep forecasts as uncertain projections.
-   - Compare across fields when a shared mechanism is informative. Map actors, variables, constraints, or feedback loops explicitly, then state where the analogy fails; resemblance alone is not evidence.
-   - When relevant, include sourced domestic and international thinkers, researchers, or practitioners, whether agreeing, disagreeing, or offering complementary views. Compare actual premises and contexts rather than treating either region as one position. Distinguish direct comments on this material from documented general views; your application of someone's framework is `推演`. State gaps when no useful sourced comparison is available.
-   - Consider another framework from research, industry, or practice when it explains the same phenomenon and changes the judgment. Identify its different mechanism and what observation could distinguish the accounts.
-   - Explain the real axis of disagreement: facts, causal mechanism, unit of analysis, time horizon, objective, or values.
-   - Never invent a “mainstream view” or opposition merely for balance.
-   - Distinguish information available when the source was written from later developments.
+先提出若干候选线索，再选最能改变结论的 1–3 个，不为凑数：
 
-6. **Extract durable cognitive gains**
-   - This is the highest-priority section. Separate *new insight* from *change to an existing view*; neither requires the other. If the user's prior view is unknown, state the new understanding and its use without attributing a starting belief to the user.
-   - Look especially for:
-     - a new concept, reusable mechanism, or transferable decision framework;
-     - a confused concept becoming separated;
-     - an omitted variable becoming visible;
-     - an absolute claim becoming conditional;
-     - two apparent contradictions resolving at different levels or time scales;
-     - a better mechanism that creates new predictions;
-     - a decision rule changing because the baseline or tradeoff changed;
-     - an existing view gaining stronger support without changing its core.
-   - For each candidate, ask whether it explains more than one observation, improves future judgments, exposes an important variable, changes causal understanding, or could change a decision. Distinguish those gains from reworded familiar ideas, rhetoric, unsupported bold predictions, and narrow cases presented as universal rules.
-   - Express a meaningful gain as `starting understanding -> new or better understanding -> supporting reason -> effect on future judgment`. When the starting understanding is unknown, state only the new insight and its use.
-   - Mark whether the gain comes from the source, external evidence, or model inference. Place interesting but insufficiently supported claims under `暂不更新`, not among adopted conclusions.
-   - Do not present an inference as established fact.
-   - If the first-principles derivation and the source disagree, show exactly which premise, mechanism, or objective creates the divergence. If evidence cannot decide, keep both possibilities open.
-   - If the material yields little beyond familiar ideas or weak evidence, say `这篇材料的新认知有限` and explain why without manufacturing novelty.
+- **反常与张力**：哪些事同时为真却看似矛盾？什么现象不符合作者模型？是否是层次、时间尺度或约束条件不同？
+- **缺失的分母与反面**：作者展示了哪些成功者、极端案例、指标，却没展示失败者、基准组、机会成本与反事实？
+- **隐藏的驱动**：谁有激励改变行为？谁承担成本/获取收益？指标、反馈、选择偏差会不会让看上去正确的办法失效？
+- **方向与边界翻转**：短期有效而长期失效、个体最优导致系统次优、规模扩大后失灵、达到某阈值出现反向效果？
+- **没有被问的问题**：即便作者是对的，什么更深层的问题仍未回答？什么假设若改变，会让建议反转？
+- **最有意思的细节**：一个看似边缘的例子、限制、措辞或失败案例，是否揭示比全文主论点更一般的机制？
 
-7. **Identify the next highest-value unknown**
-   - Keep only 1-3 unresolved questions whose answers could materially change the judgment.
-   - For the most important one, state what evidence, comparison, data, or low-cost experiment could discriminate between explanations.
-   - Do not force every reading into a 48-hour experiment or an action plan.
+评选标准：**高影响 × 非显然性 × 可解释/可验证性**。不要从“我能套用什么框架”出发，要从“材料里什么最值得解释”出发。
 
-## Default Output
+### C. 从零重建与对抗性验证
 
-Always give a concise core-view summary. Keep `认知增量` and the closing takeaways as the destination. Consider breadth, depth, time, and analogy, then integrate the relevant lenses within the sections below; adapt or omit analytical sections when they add no value. Briefly explain when an explicitly requested lens adds little. Within `认知增量`, include only categories with substantive content.
+对每个重点线索：
 
-### 1. 核心观点与作者的思路
-Briefly state the core question, the few core views, supporting chain, indispensable qualifications, and the author's mental model: key variables, causal links, and what that model would predict. When useful, compress the main claim into:
+1. **独立建模**：目标/受益者、约束、可观测变量、因果链、反馈、时间尺度、基准方案。先尝试不使用原文流行术语推导。
+2. **关键支点**：找出一两个 load-bearing assumptions；问“在合理范围内变更它，结论会不会反转？”
+3. **替代机制**：提出能解释同一现象的另一条路径，说明不同机制各自会预测什么。
+4. **逆向/反事实**：怎样会失败？若没有采取这个办法会怎样？谁看不到、谁没被计算、哪些长期或二阶效应会涌现？
+5. **判断证据**：观察到的相关性并不自动等于因果性；检验样本选择、回归均值、测量代理、反向因果、混杂因素、反应性行为与外推边界。
+6. **有条件地裁决**：`较有支持 / 条件成立 / 论证不足 / 证据相反 / 暂不能判断`。具体指出差在哪个环节，不要为显得批判而编造反对意见。
 
-`在条件 A 下，基于证据 B，通过机制 C，作者得出结论 D。`
+当用户给出观点或正在做的决策时，以它为判断基线；没有时，**不要擅自假定用户原本相信相反观点**。
 
-### 2. 第一性原理重建与关键检验
-Independently derive the central mechanism, then compare it with the author's model. Analyze the few claims that carry the conclusion. Show hidden assumptions, omitted variables, evidence strength, counterexamples, and boundary conditions. End each major claim with a reasoned verdict such as:
-- 较有支持
-- 在特定条件下成立
-- 论证不足（说明缺少的证据或推理环节）
-- 存在实质性问题
+### D. 按材料动态选用思维镜头
 
-### 3. 放到更广的视角与时间中看
-Compare the author's model with useful stakeholder, level, disciplinary, domestic or international perspectives. Where relevant, connect historical precedents, present conditions, conditional futures, and cross-domain analogies. Explain what each comparison changes, its limitations, and what observation would distinguish explanations or scenarios. Combine related lenses into a coherent account instead of filling separate slots.
+先扫描材料的结构，再从 [references/mental-models.md](references/mental-models.md) 选择**最多 2–4 个真正改变分析的框架**，也可以一个不用。请按“症状 → 机制 → 框架”选，而不是反过来：
 
-### 4. 认知增量
-Spend the most analytical effort here. Do not restate the source or fill categories mechanically. Use the applicable labels:
+| 材料信号 | 优先分析的问题 | 可用工具示例 |
+| --- | --- | --- |
+| 作者说“必然如此 / 底层规律” | 哪些约束是事实，哪些只是经验假设？ | 第一性原理、奥卡姆、非二元 |
+| 成功故事 / 增长神话 | 失败案例在哪里，基准是什么？ | 幸存者偏差、机会成本、马太效应 |
+| KPI、排行榜、考核、激励 | 指标改变行为后，原结论还成立吗？ | 古德哈特、风险共担、沉默的螺旋 |
+| 快速技术变革、长期竞争 | 对手会反应吗？何时有反馈环？ | 红皇后、飞轮、复利、马太效应 |
+| 投入过多、难以退出、选择困难 | 继续投入与放弃的边际价值是什么？ | 沉没成本、机会成本、逆向、布里丹毛驴 |
+| 流行心理/管理学解释 | 效应证据强吗，是否把隐喻当规律？ | 达克效应、霍桑效应、破窗效应等（审慎） |
 
-- **新增认知：** What concept, mechanism, perspective, or reusable framework may have been missing before?
-- **认知修正：** Which prior judgment should change, and on what evidence?
-- **边界校准：** Which otherwise useful view holds only under specified conditions?
-- **强化确认：** Which existing understanding gains stronger support or a clearer explanation?
-- **暂不更新：** Which interesting claims are too uncertain, weakly supported, or merely reworded familiar ideas to adopt?
+**每个选中框架都须交出三个东西**：①它揭示的具体隐藏变量/机制；②区别于常识的可检验预测或反例；③在哪些条件下不适用。做不到就删去该框架的名称。不要把“熵”“复利”“飞轮”等隐喻当成证据。
 
-For each substantive gain, explain why it is worth retaining and how it changes future interpretation or decisions. If prior beliefs were not provided, do not pretend to know them.
+可在 [references/analysis-framework.md](references/analysis-framework.md) 查具体因果审计、时间视角、国内外对比、类比边界和质量标准。在 [references/insight-examples.md](references/insight-examples.md) 查对比示例。
 
-### 5. 下一步最值得弄清什么
-Give only the unresolved questions with the highest information value and one useful verification path when appropriate.
+### E. 必要的外部校验与跨域扩展
 
-### 最值得长期记住的认知
+- 对材料的关键事实、研究效应、争议观点、当代结论，若可用且用户未禁止，进行**有目标的外部核验**；优先原始研究、系统综述、官方数据/一手来源。不要为了罗列名人意见而搜索。
+- 国内外观点仅在真实材料和有差异的前提下比较；不能把某研究者对类似问题的看法伪装成其对本文的直接评价。
+- 类比要映射真正共享的机制及失效边界；历史比较要解释环境改变；未来推演分为**已知事实 / 条件推演 / 观察信号**。
+- 如资料本身属于技术系统原理讲解，除非用户明确重在观点洞见，否则优先使用 `deep-understanding`。
 
-Answer: `如果我只能从这篇材料中带走少数几个认知，哪些最值得长期记住？` Usually give 3–5 concise, transferable insights rather than article-summary bullets. Give fewer if the material supports fewer; if it supports none, say so plainly.
+### F. 生产真正的“认知增量”
 
-## Evidence and Epistemic Discipline
+每个候选洞见须尽量回答：
 
-Use explicit labels when they improve clarity:
-- **原文：** directly supported by the supplied source.
-- **外部证据：** supported by researched sources.
-- **推演：** model-derived inference or extension.
-- **未知：** insufficient evidence to decide.
+`原本容易怎样理解（不等于用户真实想法） → 更精确/更深的解释 → 为什么成立、哪项材料或证据支撑 → 哪些条件下会失效 → 以后如何改变判断`。
 
-For normative claims, expose goals and tradeoffs instead of pretending they can be proved by facts alone.
+经过以下**洞见质量闸门**：
 
-For external perspectives, cite the specific source next to the claim. If browsing is unavailable, say so and present theoretical alternatives as analysis, not as verified positions held by named people.
+- **非复述**：是否超出了给原文换一种说法？
+- **机制性**：是否解释了“为什么”而非只给一个有气势的结论？
+- **可区分性**：能否提出不同于常规理解的预测、反例或观察？
+- **迁移性/决策价值**：能帮助理解其他情境或实际判断吗？
+- **证据诚实**：是原文主张、外部事实还是推演？强度与断言一致吗？
 
-## Style
+优先保留 2–4 条高质量洞见，而不是机械产出 10 条。允许得到`新机制`、`更好区分`、`条件化规则`、`反直觉二阶效应`、`更有用的问题`等。**有意思但没证明的想法也有价值，但必须标成「值得验证的假设」，不能冒充“已获得的新认知”。** 如果没有扎实的新增见解，明确说材料认知增量有限。
 
-- Respond in Chinese by default.
-- Be direct, precise, and readable; preserve caveats that can change the conclusion.
-- Scale depth with source complexity and user preference. Spend words on decisive premises, counterarguments, and cognitive updates rather than meeting a length target.
-- Prefer a few strong paragraphs over mechanically filling many categories.
-- Use tables, diagrams, or worked examples only when they clarify a real relationship.
-- **Diagram or worked example:** Make relationships, order, state changes, or a transformation visible. Label the meaningful edges and conditions. Explain what the visual leaves out.
-- **Interactive page:** When changing inputs, stepping through time, or comparing branches is central to understanding, build a small runnable page with controls and visible outcomes. State which parts are illustrative or simulated.
-- Do not manufacture contrarianism, novelty, cross-domain analogies, or “颠覆性洞察”.
-- Do not automatically force an AI-era, career, investing, or personal-growth angle. Connect to the user's context only when it materially improves the analysis.
+## 默认中文输出（按价值剪裁，不要机械填空）
 
-## Optional User Context
+1. **一句话抓本质 + 核心观点**：让用户迅速把握作者试图解释什么、凭什么相信。
+2. **最值得深挖的 2–3 个发现**：每个以具体、带张力的结论作小标题；说明触发线索、独立机制、关键反例/假设、审慎判断。可自然使用少量思维框架，但不另起 30 条清单。
+3. **被忽略的另一种解释 / 哪些地方可能错**：只谈真正可能改变结论的问题；必要时呈现双方最强说法及缺失证据。
+4. **认知增量（重点）**：通常 2–4 个可迁移的新认识，写出机制、适用范围、未来判断用途。按需区分 `新增认知`、`边界修正`、`强化确认`、`待验证假设`。
+5. **最值得进一步查证的 1–2 个问题**：说明哪条数据、对照、原始材料或低成本实验最能决定答案。
+6. **最后带走的 1–3 句话**：能长期记住的认识，不是文章的原句式摘要。
 
-If the user supplies their current belief, decision, or concern, treat it as the cognitive baseline and explicitly test how the source should update it. If not supplied, do not assume the user holds a naive or opposite view.
+短材料减少段落；用户要快速阅读时浓缩；深度长文可扩展。但**分析贡献应明显多于重述**，最突出的发现放在前面。遇到非常反常、足以扭转结论的一个洞见，可用它替代四平八稳的均匀结构。
 
-## Boundary with Deep Understanding
+## 证据与表达规则
 
-Use this skill when a *specific piece of material* is the object of reading and the outcome is what the user should newly learn, revise, qualify, or retain. Use `deep-understanding` when the object is a technical system, architecture, code path, SQL query, incident, or mechanism itself and the outcome is understanding how it works. Both may use mental models, diagrams, first principles, and verification; route by the user's object and desired outcome.
+- 在敏感处清楚标示：`原文观点`、`外部证据`、`独立推演`、`尚待证实`。重大核验引用尽可能贴近对应结论。
+- 区分**有趣**（假设/问题/类比）、**可信**（有证据）与**有用**（改变选择）：三个维度可不一致。
+- 不伪造材料段落、实验结果、知名人物立场或用户的先验信念。找不到材料或只有摘要，声明阅读范围并降低结论强度。
+- 数字规律不必然普适；心理学效应不适合给个体贴标签；决策启发式需考虑成本、风险、情境。
+- 避免以“第一性原理”之名跳过领域事实，或用哲学、物理比喻替代实证。
+- 面对规范性分歧，先说明不同人的目标/价值权衡，而非声称存在唯一“正确结论”。
+- 默认中文，精炼但有因果细节。图表或 Mermaid 仅在确实能显化因果、反馈、时间和竞争解释时使用，不必制造图。
 
-For finer execution details and quality checks, consult [references/analysis-framework.md](references/analysis-framework.md).
+## 完成前自检
+
+- 是否准确表达作者最强论点，没有稻草人？
+- 至少一个洞见是否**不是原文的改写，也不是简单贴上思维模型标签**？
+- 决定性批评是否指出证据/机制/边界的哪一环不成立？
+- 每一个流行定律/类比是否有适用边界，并未冒充铁律？
+- 是否区分事实、解释、推演、未证实的猜想？
+- 是否有一项“若它为真，我就应改变结论”的可验证信息？
+- 如果来源不足或材料没有新意，是否诚实承认？

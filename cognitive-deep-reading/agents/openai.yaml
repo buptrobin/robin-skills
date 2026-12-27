@@ -1,7 +1,7 @@
 interface:
-  display_name: "深度阅读与认知增量"
-  short_description: "总结核心观点，从原理、广深、历史未来与跨领域视角提炼认知"
-  default_prompt: "使用 $cognitive-deep-reading 总结这份材料的核心观点，从第一性原理和批判性思维深入检验，并结合相关的广度、历史到未来、跨领域类比与国内外观点，提炼值得长期保留的新认知和需要校准的判断。"
+  display_name: "深度阅读与认知挖掘"
+  short_description: "从材料中挖掘底层机制、逻辑漏洞、反常细节与真正的新认知"
+  default_prompt: "使用 $cognitive-deep-reading 深读这份材料。准确提炼核心观点后，寻找最值得追问的反常细节、隐藏前提、对立解释和深层机制。必要时选择少量适用的思维模型，区分证据和推演，重点告诉我哪些是非显然且值得长期保留的新认知、哪些观点可能有问题，以及什么证据能推翻它们。不要机械罗列思维框架。"
 policy:
   products:
   - chatgpt
